@@ -1,0 +1,1 @@
+{"actions":[{"at_s":1.0,"key":"ui_accept","type":"key"},{"at_s":2.0,"duration_s":1.0,"key":"KEY_W","type":"key"},{"at_s":4.0,"name":"before-boost","type":"screenshot"},{"args":[],"at_s":5.0,"method":"boost","type":"call"},{"at_s":6.5,"name":"after-boost","type":"screenshot"}],"capture_every_s":2,"duration_s":12,"fps_warn_below":30,"project":"."}
