@@ -1,0 +1,31 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "playtestbot"
+version = "0.1.0"
+description = "Scripted playtests with an FPS report for Godot games"
+readme = "README.md"
+license = { text = "MIT" }
+authors = [
+    { name = "Nguyen Dang Khoa" },
+]
+requires-python = ">=3.9"
+keywords = ["godot", "playtest", "fps", "automation", "game-dev", "cli"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Environment :: Console",
+    "Topic :: Games/Entertainment",
+    "Topic :: Software Development :: Testing",
+]
+
+[project.urls]
+Homepage = "https://github.com/ngdangkhoa-dev/playtestbot"
+
+[project.scripts]
+playtestbot = "playtestbot.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["playtestbot*"]
