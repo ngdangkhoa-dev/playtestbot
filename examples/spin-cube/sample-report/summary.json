@@ -1,0 +1,88 @@
+{
+  "stats": {
+    "frame_count": 190,
+    "duration_covered_s": 12.006,
+    "avg_fps": 17.78,
+    "min_fps": 6.67,
+    "one_percent_low_fps": 6.71,
+    "mean_frame_time_ms": 56.258,
+    "worst_frame_time_ms": 150.0,
+    "fps_warn_below": 30.0,
+    "frames_below_warn": 118,
+    "pct_frames_below_warn": 62.11
+  },
+  "worst_dips": [
+    {
+      "start_s": 0.018,
+      "end_s": 0.814,
+      "duration_s": 0.796,
+      "min_fps": 7.59,
+      "frames": 3
+    },
+    {
+      "start_s": 4.991,
+      "end_s": 5.78,
+      "duration_s": 0.789,
+      "min_fps": 9.09,
+      "frames": 9
+    },
+    {
+      "start_s": 7.119,
+      "end_s": 7.89,
+      "duration_s": 0.771,
+      "min_fps": 10.11,
+      "frames": 8
+    }
+  ],
+  "screenshots": [
+    {
+      "file": "after-boost.png",
+      "size_bytes": 29509
+    },
+    {
+      "file": "before-boost.png",
+      "size_bytes": 30970
+    },
+    {
+      "file": "frame_0001.png",
+      "size_bytes": 32232
+    },
+    {
+      "file": "frame_0002.png",
+      "size_bytes": 30970
+    },
+    {
+      "file": "frame_0003.png",
+      "size_bytes": 30932
+    },
+    {
+      "file": "frame_0004.png",
+      "size_bytes": 32327
+    },
+    {
+      "file": "frame_0005.png",
+      "size_bytes": 30528
+    },
+    {
+      "file": "frame_0006.png",
+      "size_bytes": 31325
+    }
+  ],
+  "video": "playtest.mp4",
+  "meta": {
+    "scenario": "examples/spin-cube/scenario.json",
+    "project": "examples/spin-cube",
+    "started_at": "2026-11-26T14:23:23",
+    "display_mode": "provided display :140",
+    "godot_returncode": 0,
+    "timed_out": false,
+    "renderer_line": "OpenGL API 4.5 (Core Profile) Mesa 25.2.8-0ubuntu0.24.04.5 - Compatibility - Using Device: Mesa - llvmpipe (LLVM 20.1.2, 256 bits)",
+    "duration_s": 12.0,
+    "actions": 5,
+    "godot_version": "4.7.2-stable (official)",
+    "os": "Linux",
+    "rendering_driver": "opengl3",
+    "rendering_method": "gl_compatibility"
+  },
+  "sparkline": "▂▂▁▂▅▄▅▆▅▄▂▃▃▃▁▁▁▄▄▃▂▂▁▄▃▂▁▁▃▃▆▆▂▂▅▄▁▁▁▄▃▁▃▂▂▄▄▆▄▄▄▅▄▃█▂▃▃▆▄"
+}
